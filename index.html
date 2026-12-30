@@ -3,269 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Md Zihadul Islam - Academic Profile</title>
+  <title>Abu Saleh Molla- Academic Profile</title>
 
   <style>
-    :root {
-      --primary: #0f172a;      /* ডিপ স্লেট নেভি (হেডার ও হেডিং) */
-      --accent: #0369a1;       /* মার্জিত একাডেমিক ব্লু */
-      --accent-light: #e0f2fe; /* হালকা নীল (ট্যাগ ও হাইলাইট) */
-      --bg-body: #f1f5f9;      /* সফট গ্রে ব্যাকগ্রাউন্ড */
-      --bg-card: #ffffff;      /* সাদা কার্ড */
-      --text-main: #334155;    /* আরামদায়ক গাঢ় ধূসর টেক্সট */
-      --text-muted: #64748b;   /* হালকা ধূসর টেক্সট */
-      --border: #e2e8f0;       /* সূক্ষ্ম বর্ডার */
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
     body {
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-family: Arial, sans-serif;
       margin: 0;
-      background-color: var(--bg-body);
-      color: var(--text-main);
-      line-height: 1.7;
+      background-color: #ffffff;
+      color: #000000;
     }
 
-    /* Header & Navigation */
     header {
-      background-color: var(--primary);
-      padding: 16px 30px;
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 15px 30px;
       display: flex;
       align-items: center;
-      justify-content: center;
+      justify-content: space-between;
       flex-wrap: wrap;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-      position: sticky;
-      top: 0;
-      z-index: 100;
+    }
+
+    header img {
+      height: 50px;
     }
 
     nav a {
-      color: #e2e8f0;
-      margin: 0 14px;
+      color: #ffffff;
+      margin: 0 12px;
       text-decoration: none;
-      font-weight: 500;
-      font-size: 15px;
-      transition: color 0.2s ease;
+      font-weight: bold;
     }
 
     nav a:hover {
-      color: #38bdf8;
-    }
-
-    /* Main Container */
-    .container {
-      max-width: 1150px;
-      margin: 35px auto;
-      display: flex;
-      flex-direction: row;
-      gap: 30px;
-      padding: 0 20px;
-      align-items: flex-start;
-    }
-
-    /* Left Profile Card */
-    .profile-card {
-      flex: 1;
-      max-width: 320px;
-      background-color: var(--bg-card);
-      padding: 30px 25px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
-      text-align: center;
-      position: sticky;
-      top: 80px;
-    }
-
-    .profile-card img {
-      width: 210px;
-      height: 210px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 4px solid var(--accent-light);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    }
-
-    .info h1 {
-      font-size: 22px;
-      color: var(--primary);
-      margin: 18px 0 8px 0;
-    }
-
-    .info p {
-      font-size: 14.5px;
-      color: var(--text-muted);
-      text-align: center;
-      margin: 0;
-      line-height: 1.6;
-    }
-
-    .email-links {
-      margin-top: 15px;
-      padding-top: 15px;
-      border-top: 1px solid var(--border);
-      font-size: 13.5px;
-    }
-
-    .email-links a {
-      color: var(--accent);
-      text-decoration: none;
-      display: block;
-      margin: 4px 0;
-      word-break: break-word;
-    }
-
-    .email-links a:hover {
       text-decoration: underline;
     }
 
-    /* Right Content Card */
+    .container {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      padding: 40px;
+      background-color: #f9f9f9;
+    }
+
+    .profile-pic {
+      flex: 1;
+      text-align: center;
+    }
+
+    .profile-pic img {
+      width: 250px;
+      border-radius: 8px;
+      border: 3px solid #1e3a8a;
+    }
+
+    .info {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #000;
+      text-align: center;
+    }
+
     .content {
-      flex: 2.3;
-      background-color: var(--bg-card);
-      padding: 35px 40px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+      flex: 2;
+      padding-left: 30px;
     }
 
     .quote {
       font-style: italic;
-      font-size: 16.5px;
-      color: var(--accent);
-      background-color: #f0f9ff;
-      border-left: 4px solid var(--accent);
-      padding: 12px 18px;
-      border-radius: 0 8px 8px 0;
-      margin-bottom: 25px;
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #e63946;
     }
 
     h2 {
-      margin-top: 30px;
-      margin-bottom: 14px;
-      font-size: 20px;
-      color: var(--primary);
-      border-bottom: 2px solid var(--accent-light);
-      padding-bottom: 6px;
+      margin-top: 25px;
+      font-size: 22px;
+      color: #1e3a8a;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 5px;
     }
 
     p {
+      line-height: 1.7;
       text-align: justify;
-      font-size: 15.5px;
-      margin-bottom: 15px;
     }
 
-    /* Tag Styling for Research Interests */
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    .tag {
-      background-color: var(--accent-light);
-      color: var(--accent);
-      padding: 5px 12px;
-      border-radius: 20px;
-      font-size: 13.5px;
-      font-weight: 500;
-    }
-
-    /* Skills List */
-    .skills-list {
-      padding-left: 20px;
-      margin: 10px 0 15px 0;
-      font-size: 15px;
-    }
-
-    .skills-list li {
-      margin-bottom: 8px;
-    }
-
-    /* Education Block */
-    .edu-item {
-      background-color: #f8fafc;
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--primary);
-      padding: 14px 18px;
-      border-radius: 6px;
-      margin-bottom: 14px;
-    }
-
-    .edu-item strong {
-      color: var(--primary);
-      font-size: 16px;
-    }
-
-    /* Footer Icons */
     .footer-icons {
-      margin-top: 35px;
-      padding-top: 25px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
+      margin-top: 25px;
+      text-align: center;
     }
 
     .footer-icons a img {
-      width: 40px;
-      height: 40px;
+      margin: 0 15px;
+      width: 45px;
+      height: 45px;
       object-fit: contain;
-      border-radius: 8px;
-      transition: transform 0.2s ease, opacity 0.2s ease;
+      transition: transform 0.2s;
+      cursor: pointer;
     }
 
     .footer-icons a img:hover {
-      transform: translateY(-3px) scale(1.1);
-      opacity: 0.9;
-    }
-
-    /* Visitor Counter */
-    .visitor-box {
-      text-align: center;
-      margin: 25px auto 10px auto;
-      padding: 14px 20px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      max-width: 240px;
-      background-color: #f8fafc;
-    }
-
-    .visitor-box h3 {
-      margin: 0 0 8px 0;
-      font-size: 15px;
-      color: var(--primary);
+      transform: scale(1.2);
     }
 
     .copyright {
       text-align: center;
       margin-top: 20px;
-      font-size: 13.5px;
-      color: var(--text-muted);
+      font-size: 14px;
+      color: #555;
     }
 
-    /* Responsive Design */
-    @media (max-width: 850px) {
+    @media (max-width: 768px) {
+
       .container {
         flex-direction: column;
-        align-items: stretch;
-        padding: 0 15px;
+        padding: 20px;
       }
 
-      .profile-card {
-        max-width: 100%;
-        position: static;
+      .profile-pic img {
+        width: 180px;
+      }
+
+      .info {
+        font-size: 14px;
       }
 
       .content {
-        padding: 25px 20px;
+        padding-left: 0;
+        margin-top: 20px;
+      }
+
+      .footer-icons a img {
+        width: 35px;
+        height: 35px;
+        margin: 8px;
       }
 
       nav {
@@ -274,7 +146,7 @@
 
       nav a {
         display: inline-block;
-        margin: 6px 10px;
+        margin: 5px;
       }
     }
   </style>
@@ -283,133 +155,168 @@
 <body>
 
 <header>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="research.html">Research Experience</a>
-    <a href="publication.html">Publication</a>
-    <a href="awards.html">Honors & Awards</a>
-    <a href="Training.html">Training</a>
-    <a href="gallery.html">Gallery</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="research.html">Research Experience</a>
+<a href="publication.html">Publication</a>
+<a href="awards.html">Honors & Awards</a>
+<a href="Training.html">Training</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+  
 </header>
 
 <div class="container">
 
-  <!-- Profile Section -->
-  <div class="profile-card">
+  <div class="profile-pic">
+
     <img src="WhatsApp Image 2026-06-26 at 1.18.06 PM.jpeg" alt="Abu Saleh Molla">
 
     <div class="info">
+
       <h1>Abu Saleh Molla</h1>
+
       <p>
-        Graduate Researcher<br>
-        Dept. of Electrical & Electronic Engineering<br>
-        Islamic University, Bangladesh
+        Graduate Researcher <br>
+        Department of Electrical and Electronic Engineering <br>
+        Islamic University, Bangladesh <br><br>
+
+        Email:
+        <a href="mailto:abusalehmolla2019iu@gmail.com">
+          abusalehmolla2019iu@gmail.com
+        </a><br>
+
+        <a href="mailto:abu.saleh.eee@std.iu.ac.bd">
+          abu.saleh.eee@std.iu.ac.bd
+        </a>
       </p>
 
-      <div class="email-links">
-        <a href="mailto:abusalehmolla2019iu@gmail.com">mdzihadulislam.eee.iu@gmail.com</a>
-        <a href="mailto:abu.saleh.eee@std.iu.ac.bd">mdzihad0132.eee@std.iu.ac.bd</a>
-      </div>
     </div>
+
   </div>
 
-  <!-- Main Content Section -->
   <div class="content">
 
     <div class="quote">
-      “Artificial Intelligence is the new electricity” — Andrew Ng
+      “Artificial Intelligence is the new electricity – Andrew Ng”
     </div>
 
     <p>
       I am Abu Saleh Molla, currently completing my MSc degree in Electrical and Electronic Engineering at Islamic University, Bangladesh. I completed my BSc (Engg.) in Electrical and Electronic Engineering with a strong academic record and a deep passion for research, innovation, and emerging technologies.
-    </p>
-    <p>
-      My research interests include Artificial Intelligence, Machine Learning, Deep Learning, Federated Learning, Explainable AI, Network Security, Human Activity Recognition, Signal Processing, the Internet of Things (IoT), Privacy-Preserving AI, and next-generation wireless communication technologies.
-    </p>
-    <p>
-      Currently, I serve as a Research Assistant at an Artificial Intelligence and Machine Learning Laboratory, where I contribute to the development of intelligent and trustworthy AI systems. I am also a research team member of the Team Bangladesh NASA-GLEE Mission, a femto-satellite research initiative conducted in collaboration with the Bangladesh ICT Division, SPARRSO, and NASA.
-    </p>
-    <p>
-      My goal is to develop intelligent, secure, and scalable technologies that address real-world challenges. I am passionate about interdisciplinary research, scientific innovation, and international collaboration, with a long-term aspiration to pursue a PhD and contribute to impactful research in AI, intelligent systems, and advanced communication technologies.
+
+My research interests include Artificial Intelligence, Machine Learning, Deep Learning, Federated Learning, Explainable AI, Network Security, Human Activity Recognition, Signal Processing, the Internet of Things (IoT), Privacy-Preserving AI, and next-generation wireless communication technologies.
+
+Currently, I serve as a Research Assistant at an Artificial Intelligence and Machine Learning Laboratory, where I contribute to the development of intelligent and trustworthy AI systems. I am also a research team member of the Team Bangladesh NASA-GLEE Mission, a femto-satellite research initiative conducted in collaboration with the Bangladesh ICT Division, SPARRSO, and NASA.
+
+My goal is to develop intelligent, secure, and scalable technologies that address real-world challenges. I am passionate about interdisciplinary research, scientific innovation, and international collaboration, with a long-term aspiration to pursue a PhD and contribute to impactful research in AI, intelligent systems, and advanced communication technologies.
     </p>
 
     <h2>Research Interests</h2>
-    <div class="tags">
-      <span class="tag">Wireless Communication</span>
-      <span class="tag">Human Activity Recognition</span>
-      <span class="tag">IoT</span>
-      <span class="tag">Signal Processing</span>
-      <span class="tag">Space Communication</span>
-      <span class="tag">Computer Networking</span>
-      <span class="tag">5G / 6G</span>
-      <span class="tag">Wireless Network Security</span>
-      <span class="tag">STAR-RIS</span>
-      <span class="tag">Machine Learning</span>
-      <span class="tag">Deep Learning</span>
-      <span class="tag">Federated Learning</span>
-    </div>
-
-    <h2>Skills & Expertise</h2>
-    <ul class="skills-list">
-      <li><strong>ML / DL:</strong> CNNs, RNNs/LSTMs, Autoencoders, GANs, Reinforcement Learning, Supervised & Unsupervised Learning, DRL</li>
-      <li><strong>Python Libraries:</strong> TensorFlow/Keras, PyTorch, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, SciPy</li>
-      <li><strong>Programming:</strong> Python, C, C++</li>
-      <li><strong>Simulation & Tools:</strong> MATLAB, Simulink, LaTeX, Git, MS Office</li>
-    </ul>
 
     <p>
-      Team Collaboration, Research Collaboration, Critical Thinking, Problem Solving, Technical Presentation, Scientific Literature Review, and the ability to explore and research unfamiliar or advanced technical topics independently.
+     Wireless communication,  Human Activity recognition, IoT, Signal processing, Space communication, Computer Networking, 5G,6G, wireless Network Security, STAR-RIS, ML,DL, Federated learning,
+    </p>
+
+    <h2>Skills & Expertise</h2>
+
+    <p>
+    ML/DL: CNNs, RNNs/LSTMs, Autoencoders, GANs, Reinforcement Learning, Supervised & Unsupervised Learning, DRL
+Python Libraries: TensorFlow/Keras, PyTorch, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, SciPy
+Programming: Python | C | C++ Simulation: MATLAB, Simulink Tools: LATEX, Git, MS Office
+    </p>
+
+    <p>
+      Team Collaboration, Research Collaboration,
+      Critical Thinking, Problem Solving,
+      Technical Presentation,
+      Scientific Literature Review,
+      and the ability to explore and research
+      unfamiliar or advanced technical topics independently.
     </p>
 
     <h2>Background</h2>
-    <div class="edu-item">
+
+    <p>
       <strong>Master of Science (M.Sc.) in Electrical and Electronic Engineering</strong><br>
       Islamic University<br>
-      Session: 2023–2024 (Ongoing) | CGPA: 3.77
-    </div>
+      Session: 2023–2024 (Ongoing)<br>
+    
+      CGPA: 3.77
+    </p>
 
-    <div class="edu-item">
+    <p>
       <strong>Bachelor of Science (B.Sc.) in Electrical and Electronic Engineering</strong><br>
       Islamic University<br>
-      Session: 2019–2020 | CGPA: 3.52
-    </div>
+      Session: 2019–2020<br>
+      CGPA: 3.52
+    </p>
 
     <!-- Footer Icons -->
-    <div class="footer-icons">
-      <a href="https://www.linkedin.com/in/abu-saleh-molla-275a13200?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-        <img src="photo_2026-05-22_08-16-32 (2).jpg" alt="LinkedIn">
-      </a>
-      <a href="https://www.researchgate.net/profile/Abu-Molla-2" target="_blank">
-        <img src="photo_2026-05-22_08-27-33.jpg" alt="ResearchGate">
-      </a>
-      <a href="https://scholar.google.com/citations?user=sutfDEoAAAAJ&hl=en" target="_blank">
-        <img src="photo_2026-05-22_08-28-18.jpg" alt="Google Scholar">
-      </a>
-      <a href="https://orcid.org/0000-0001-7968-9979" target="_blank">
-        <img src="photo_2026-05-22_08-16-31 (3).jpg" alt="ORCID">
-      </a>
-      <a href="mailto:abusalehmolla2019iu@gmail.com">
-        <img src="photo_2026-05-22_08-16-31 (2).jpg" alt="Gmail">
-      </a>
-      <a href="https://www.facebook.com/share/189UzNismf/" target="_blank">
-        <img src="photo_2026-05-22_08-27-33 (2).jpg" alt="Facebook">
-      </a>
-      <a href="https://github.com/abusalehmolla2019" target="_blank">
-        <img src="1000_F_250305943_sDC6la1N1fDl3bLgfLxOkQwItIodsdMb(1).jpg" alt="GitHub">
-      </a>
-    </div>
 
-    <!-- Visitor Counter -->
-    <div class="visitor-box">
-      <h3>👥 Total Visitors</h3>
-      <img src="https://visitor-badge.laobi.icu/badge?page_id=abusalehmolla2019.academic-portfolio" alt="Visitor Count">
-    </div>
+<div class="footer-icons" style="display:flex;justify-content:center;align-items:center;gap:25px;flex-wrap:wrap;">
 
-    <div class="copyright">
-      © 2026 Abu Saleh Molla | Academic Portfolio
-    </div>
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/abu-saleh-molla-275a13200?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+    <img src="photo_2026-05-22_08-16-32 (2).jpg" alt="LinkedIn" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+  <!-- ResearchGate -->
+  <a href="https://www.researchgate.net/profile/Abu-Molla-2" target="_blank">
+    <img src="photo_2026-05-22_08-27-33.jpg" alt="ResearchGate" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+  <!-- Google Scholar -->
+  <a href="https://scholar.google.com/citations?user=sutfDEoAAAAJ&hl=en" target="_blank">
+    <img src="photo_2026-05-22_08-28-18.jpg" alt="Google Scholar" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+  <!-- ORCID -->
+  <a href="https://orcid.org/0000-0001-7968-9979" target="_blank">
+    <img src="photo_2026-05-22_08-16-31 (3).jpg" alt="ORCID" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+  <!-- Gmail -->
+  <a href="mailto:abusalehmolla2019iu@gmail.com">
+    <img src="photo_2026-05-22_08-16-31 (2).jpg" alt="Gmail" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/share/189UzNismf/" target="_blank">
+    <img src="photo_2026-05-22_08-27-33 (2).jpg" alt="Facebook" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+  <!-- GitHub -->
+  <a href="https://github.com/abusalehmolla2019" target="_blank">
+    <img src="1000_F_250305943_sDC6la1N1fDl3bLgfLxOkQwItIodsdMb(1).jpg" alt="GitHub" style="width:60px;height:60px;object-fit:contain;">
+  </a>
+
+</div>
+ <!-- Visitor Counter -->
+<div style="
+    text-align:center;
+    margin-top:25px;
+    padding:15px;
+    border:2px solid #1e3a8a;
+    border-radius:10px;
+    max-width:250px;
+    margin-left:auto;
+    margin-right:auto;
+    background:#f5f8ff;
+">
+    <h3 style="margin:0 0 10px 0;color:#1e3a8a;">
+        👥 Total Visitors
+    </h3>
+
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=abu-saleh-molla.portfolio-profile-unique"
+         alt="Visitor Count">
+</div>
+
+<div class="copyright">
+  © 2025 Abu Saleh Molla | Academic Portfolio
+</div>
 
   </div>
 
