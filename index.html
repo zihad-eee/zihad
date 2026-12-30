@@ -310,9 +310,36 @@ Programming: Python | C | C++ Simulation: MATLAB, Simulink Tools: LATEX, Git, MS
         👥 Total Visitors
     </h3>
 
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=abu-saleh-molla.portfolio-profile-unique"
-         alt="Visitor Count">
+    <div id="visitor-count" style="
+        display:inline-block;
+        padding:6px 14px;
+        background:#1e3a8a;
+        color:#ffffff;
+        border-radius:6px;
+        font-weight:bold;
+        font-size:18px;
+    ">2015</div>
 </div>
+
+<script>
+  (function () {
+    const startCount = 2015;
+    const storageKey = "abu_saleh_molla_portfolio_v1_visits";
+    let current = Number(localStorage.getItem(storageKey));
+
+    if (!Number.isFinite(current) || current < startCount) {
+      current = startCount;
+    } else {
+      current += 1;
+    }
+
+    localStorage.setItem(storageKey, String(current));
+    const el = document.getElementById("visitor-count");
+    if (el) {
+      el.textContent = current.toLocaleString();
+    }
+  })();
+</script>
 
 <div class="copyright">
   © 2025 Abu Saleh Molla | Academic Portfolio
