@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: #f9fafb;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+      padding: 15px;
+    }
+
+    nav {
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      padding: 40px;
+      text-align: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+      color: #1e3a8a;
+      font-size: 32px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .certificate {
+      background: white;
+      border-radius: 15px;
+      padding: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-top: 4px solid #ffd700;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .certificate:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .certificate img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      border: 2px solid #e5e7eb;
+    }
+
+    /* Responsive breakpoints */
+    @media (max-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+      .container {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research Experience</a>
+    <a href="publication.html">Publication</a>
+    <a href="awards.html">Honors & Awards</a>
+    <a href="Training.html">Training</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Gallery</h1>
+
+  <div class="gallery">
+    <!-- 35 images (no captions). Place these files inside a folder named "gallery" in your project. -->
+ 
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (8).jpeg" alt="Picture 2"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM.jpeg" alt="Picture 3"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.50 AM (4).jpeg" alt="Picture 4"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.50 AM (5).jpeg" alt="Picture 5"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (4).jpeg" alt="Picture 6"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (1).jpeg" alt="Picture 7"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.23.02 AM.jpeg" alt="Picture 8"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (11).jpeg" alt="Picture 9"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (2).jpeg" alt="Picture 10"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (3).jpeg" alt="Picture 11"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (4).jpeg" alt="Picture 12"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.50 AM (5).jpeg" alt="Picture 13"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (6).jpeg" alt="Picture 14"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (7).jpeg" alt="Picture 15"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (8).jpeg" alt="Picture 16"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (9).jpeg" alt="Picture 17"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM.jpeg" alt="Picture 18"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (1).jpeg" alt="Picture 19"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (2).jpeg" alt="Picture 20"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (3).jpeg" alt="Picture 21"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (4).jpeg" alt="Picture 22"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (5).jpeg" alt="Picture 23"></div>
+   
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.52 AM (7).jpeg" alt="Picture 25"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.50 AM (1).jpeg" alt="Picture 26"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.50 AM (2).jpeg" alt="Picture 27"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.54 AM (1).jpeg" alt="Picture 28"></div>
+   
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.54 AM (3).jpeg" alt="Picture 30"></div>
+
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.54 AM.jpeg" alt="Picture 31"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.43.46 AM.jpeg" alt="Picture 32"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.23.01 AM.jpeg" alt="Picture 33"></div>
+    
+
+<div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.50.13 AM.jpeg" alt="Picture 31"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.50.14 AM.jpeg" alt="Picture 32"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.50.14 AM (1).jpeg" alt="Picture 33"></div>
+    
+ <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.50.13 AM (1).jpeg" alt="Picture 35"></div> 
+<div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.43.47 AM.jpeg"Picture 33"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.20.51 AM (10).jpeg" alt="Picture 34"></div>
+    
+<div class="certificate"><img src="WhatsApp Image 2026-07-03 at 6.36.41 AM.jpeg" alt="Picture 35"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.51.37 AM.jpeg" alt="Picture 31"></div>
+    <div class="certificate"><img src="WhatsApp Image 2026-07-03 at 7.51.37 AM (1).jpeg" alt="Picture 32"></div>
+ 
+
+  </div>
+</div>
+
+</body>
+</html>
